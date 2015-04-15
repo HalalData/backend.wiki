@@ -1,0 +1,1 @@
+This wiki is intended for documenting all the HalalData API endpoints.
