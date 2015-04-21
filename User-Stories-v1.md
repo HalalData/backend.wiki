@@ -35,7 +35,7 @@
 
 **Stories:**
 
-- As a contributor, I can give the definition of halal (the venue has Halal certificate, the venue is owned by a Muslim, or the venue is not serving alcohol and any known Haram ingredients on its menu) as a rating system for each venue, so other users can now why this venue exist in HalalData database.
+- As a contributor, I can give the definition of halal (the venue has Halal certificate, the venue is owned by a Muslim, or the venue is not serving alcohol and any known Haram ingredients on its menu) as a rating system for each venue, so other users can know why this venue exist in HalalData database.
 
 - As a contributor, I can write a comment to the venue, so other users can know the additional information by reading the comment for each venue.
   
